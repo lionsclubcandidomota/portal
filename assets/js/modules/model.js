@@ -55,7 +55,11 @@ export function appointments() {
   const meetings = state.data.meetings.map(meeting => ({
     ...meeting, type: 'meeting', title: meeting.theme || 'Reunião', details: meeting.notes
   }));
-  return [...events, ...meetings].sort((a, b) => `${a.date} ${a.time}`.localeCompare(`${b.date} ${b.time}`));
+  const trainings = (state.data.trainings || []).map(training => ({
+    ...training, type: 'training', title: training.title || training.theme || 'Treinamento',
+    details: training.details || training.description || training.notes
+  }));
+  return [...events, ...meetings, ...trainings].sort((a, b) => `${a.date} ${a.time}`.localeCompare(`${b.date} ${b.time}`));
 }
 
 export function upcomingAppointments(limit = Infinity) {

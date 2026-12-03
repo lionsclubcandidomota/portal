@@ -26,7 +26,7 @@ const cssFiles = await collectTextFiles('assets/css/', '.css');
 const js = jsFiles.map(file => file.text).join('\n');
 const css = cssFiles.map(file => file.text).join('\n');
 
-const allowed = ['settings','birthdays','events','meetings','notices','leaders'];
+const allowed = ['settings','birthdays','events','meetings','trainings','notices','leaders'];
 const keys = Object.keys(json.data || {}).sort();
 if (JSON.stringify(keys) !== JSON.stringify([...allowed].sort())) throw new Error(`Chaves públicas inesperadas: ${keys.join(', ')}`);
 for (const forbidden of ['treasury','treasuryAccounts','treasuryCategories','familyGroups','mutualGroups','portalUsers','accessRoles']) {
@@ -45,6 +45,7 @@ if (!/\.ui-icon\{[^}]*fill:none;[^}]*stroke:currentColor;[^}]*stroke-width:/s.te
   throw new Error('Os ícones públicos precisam ser renderizados por traço (stroke), não por fill.');
 }
 
+if (!/const trainings = \(state\.data\.trainings \|\| \[\]\)/.test(js) || !/Treinamento/.test(js)) throw new Error('A agenda pública deve carregar e identificar treinamentos.');
 if (!/function birthdayRelativeDays\(/.test(js) || !/if \(aUpcoming !== bUpcoming\) return aUpcoming \? -1 : 1;/.test(js) || !/return bDays - aDays/.test(js)) {
   throw new Error('A ordenação pública de aniversários deve priorizar próximos e depois os já ocorridos, do mais recente ao mais antigo.');
 }
@@ -76,4 +77,4 @@ await Promise.all([
   'assets/js/modules/core.js','assets/js/modules/model.js','assets/js/modules/shell.js'
 ].map(path => access(new URL(path, root))));
 
-console.log(`Portal público validado: ${json.data.birthdays.length} aniversariantes, ${json.data.leaders.length} dirigentes, ${json.data.events.length + json.data.meetings.length} compromissos e ${json.data.notices.length} avisos. Estrutura: ${jsFiles.length} módulos JS e ${cssFiles.length} folhas CSS.`);
+console.log(`Portal público validado: ${json.data.birthdays.length} aniversariantes, ${json.data.leaders.length} dirigentes, ${json.data.events.length + json.data.meetings.length + (json.data.trainings || []).length} compromissos e ${json.data.notices.length} avisos. Estrutura: ${jsFiles.length} módulos JS e ${cssFiles.length} folhas CSS.`);

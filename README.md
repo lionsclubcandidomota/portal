@@ -169,3 +169,11 @@ npm test
 - seletor de Ano Leonístico foi integrado ao próprio banner;
 - cards dos dirigentes receberam refinamento visual para combinar com o novo cabeçalho.
 
+
+
+## Revisão 1.1.16 — Treinamentos na agenda pública
+
+- A agenda pública passa a incluir treinamentos publicados pelo clube, além de eventos e reuniões.
+- Os treinamentos recebem identificação própria nos detalhes, na listagem e no resumo da agenda.
+- A estrutura pública aceita somente os dados da coleção `trainings`, sem incluir informações internas de frequência.
+- Validador atualizado para reconhecer a nova coleção pública.

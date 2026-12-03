@@ -39,7 +39,7 @@ export function openAppointment(type, id) {
   const item = appointments().find(candidate => candidate.type === type && String(candidate.id) === String(id));
   if (!item) return;
   openModal(item.title, `<div>
-    <span class="agenda-type">${item.type === 'meeting' ? `${icon('handshake')} Reunião` : `${icon('calendar')} Evento`}</span>
+    <span class="agenda-type">${item.type === 'meeting' ? `${icon('handshake')} Reunião` : item.type === 'training' ? `${icon('file-text')} Treinamento` : `${icon('calendar')} Evento`}</span>
     <div class="detail-grid">
       <div><small>Data</small><strong>${formatDate(item.date)}</strong></div>
       <div><small>Horário</small><strong>${escapeHtml(item.time || 'Não informado')}</strong></div>
@@ -56,6 +56,7 @@ export function renderAgenda() {
   const items = appointments();
   const meetings = items.filter(item => item.type === 'meeting').length;
   const events = items.filter(item => item.type === 'event').length;
+  const trainings = items.filter(item => item.type === 'training').length;
   const logo = escapeHtml(state.data?.settings?.logo || './public/logo.png');
 
   els.root.innerHTML = `
@@ -65,12 +66,13 @@ export function renderAgenda() {
         <span class="hero-eyebrow">Agenda do clube</span>
         <div class="hero-kicker">Compromissos públicos</div>
         <h2>Agenda pública</h2>
-        <p>Eventos e reuniões publicados pelo clube para consulta pública.</p>
+        <p>Eventos, reuniões e treinamentos publicados pelo clube para consulta pública.</p>
         <div class="hero-meta"><span class="pill">${icon('refresh')} ${escapeHtml(lastUpdateText())}</span></div>
         <div class="hero-chip-row" aria-label="Resumo da agenda">
           <span class="hero-chip">${icon('calendar')} ${items.length} compromisso${items.length === 1 ? '' : 's'}</span>
           <span class="hero-chip">${icon('handshake')} ${meetings} reuni${meetings === 1 ? 'ão' : 'ões'}</span>
           <span class="hero-chip">${icon('list')} ${events} evento${events === 1 ? '' : 's'}</span>
+          <span class="hero-chip">${icon('file-text')} ${trainings} treinamento${trainings === 1 ? '' : 's'}</span>
         </div>
       </div>
       <div class="hero-badge hero-badge-impact section-hero-badge" aria-hidden="true">
@@ -106,7 +108,7 @@ function renderAgendaList() {
       const date = parseLocalDate(item.date);
       return `<article class="agenda-item ${item.date < today ? 'agenda-item-past' : ''}">
         <div class="agenda-date"><strong>${String(date.getDate()).padStart(2, '0')}</strong><span>${new Intl.DateTimeFormat('pt-BR', { month: 'short' }).format(date).replace('.', '')}</span></div>
-        <div class="agenda-main"><span class="agenda-type">${item.type === 'meeting' ? icon('handshake') + ' Reunião' : icon('calendar') + ' Evento'}</span><h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(item.time || 'Horário não informado')} · ${appointmentLocation(item)}</p><small>${escapeHtml(item.status || 'Confirmado')}</small></div>
+        <div class="agenda-main"><span class="agenda-type">${item.type === 'meeting' ? icon('handshake') + ' Reunião' : item.type === 'training' ? icon('file-text') + ' Treinamento' : icon('calendar') + ' Evento'}</span><h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(item.time || 'Horário não informado')} · ${appointmentLocation(item)}</p><small>${escapeHtml(item.status || 'Confirmado')}</small></div>
         <button class="btn btn-ghost" type="button" data-appt="${escapeHtml(item.type)}:${escapeHtml(item.id)}">Ver detalhes</button>
       </article>`;
     }).join('')}</div>`

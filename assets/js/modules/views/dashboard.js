@@ -75,7 +75,7 @@ export function renderDashboard() {
       <div class="dashboard-side-stack">
         <article class="card dashboard-card dashboard-agenda-card">
           <div class="card-header">
-            <div><h3>${icon('calendar')} Agenda</h3><div class="card-subtitle">Próximos eventos e reuniões</div></div>
+            <div><h3>${icon('calendar')} Agenda</h3><div class="card-subtitle">Próximos eventos, reuniões e treinamentos</div></div>
             <button class="btn btn-ghost" type="button" data-go="agenda">Ver agenda</button>
           </div>
           <div class="list dashboard-agenda-list">${upcoming.length ? upcoming.map(item => `<button class="list-item dashboard-agenda-item" type="button" data-appt="${escapeHtml(item.type)}:${escapeHtml(item.id)}"><span class="kpi-icon">${icon(item.type === 'meeting' ? 'handshake' : 'calendar')}</span><span class="list-item-main"><strong>${escapeHtml(item.title)}</strong><small>${formatDate(item.date, { day: '2-digit', month: '2-digit' })} · ${escapeHtml(item.time || 'Horário não informado')}</small></span></button>`).join('') : empty('Nenhum compromisso próximo.')}</div>
