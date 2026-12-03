@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:21:42.268Z",
+  "updatedAt": "2026-12-03T19:22:10.971Z",
   "app": "Portal público do Lions Clube de Cândido Mota",
   "version": "public-1.1.1",
   "data": {
@@ -258,6 +258,17 @@
         "date": "2026-06-20",
         "time": "08:00",
         "location": "Sede Apae Cândido Mota",
+        "status": "Confirmado",
+        "description": "",
+        "locationType": "physical",
+        "onlineUrl": ""
+      },
+      {
+        "id": "e_mx7xykf1_80l1vu",
+        "name": "II Reunião do Conselho Distrital do DLB-1 - Baile do Hawai",
+        "date": "2026-11-21",
+        "time": "20:00",
+        "location": "Sede Lions Paraguaçu Paulista",
         "status": "Confirmado",
         "description": "",
         "locationType": "physical",
