@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T11:37:44.245Z",
+  "updatedAt": "2026-12-03T12:57:41.056Z",
   "app": "Portal público do Lions Clube de Cândido Mota",
   "version": "public-1.1.1",
   "data": {
@@ -220,61 +220,6 @@
         "onlineUrl": ""
       },
       {
-        "id": "e_ms40v00e_bdybkz",
-        "name": "💼 Treinamento para Presidente",
-        "date": "2026-07-13",
-        "time": "19:30",
-        "location": "",
-        "status": "Confirmado",
-        "description": "No dia 13 de julho, acontecerá o treinamento para Presidente de Clube, que será conduzido pela PDG PMJF Alexandrina Isabel.\n\n🎯 Este treinamento é indispensável para quem exercerá a presidência do clube, mas todos os associados são convidados e incentivados a participar, independentemente de ocuparem cargos. O conhecimento compartilhado fortalece a liderança e contribui para o sucesso de todo o clube.\n\n🤝 Organizem a participação em seus clubes e mobilizem o maior número possível de companheiros. Juntos, estaremos mais preparados para enfrentar os desafios e ampliar o impacto do nosso servir.\n\n🏆 A participação nos treinamentos é um dos critérios obrigatórios para a conquista do Prêmio Excelência de Clube de Lions Internacional.\n\n🌟 Importante: o Distrito também reconhecerá e premiará os clubes que participarem de todos os treinamentos promovidos durante o Ano Leonístico.\n\n✨ Contamos com a presença de todos para construirmos um Ano Leonístico 2026/2027 de liderança, capacitação, união e grandes realizações. Sua participação faz a diferença!",
-        "locationType": "virtual",
-        "onlineUrl": "https://meet.google.com/dbr-mawf-bgh"
-      },
-      {
-        "id": "e_ms40wxui_9fus2a",
-        "name": "✍️ Treinamento para Secretário (a)",
-        "date": "2026-07-15",
-        "time": "19:30",
-        "location": "",
-        "status": "Confirmado",
-        "description": "No dia 15 de julho, acontecerá o treinamento para Secretário(a) de Clube, que será conduzido pela PMJF Karina Casanova Lima.\n\n📚 Este treinamento é essencial para quem exerce a função de Secretário(a), mas todos os associados são convidados e incentivados a participar, independentemente de ocuparem cargos no clube.\n\n🤝 Organizem a participação em seus clubes e incentivem a presença de todos. A capacitação fortalece a administração dos clubes e contribui para um Ano Leonístico ainda mais produtivo e organizado.\n\n🏆 Lembramos que a participação nos treinamentos é um dos critérios obrigatórios para a conquista do Prêmio Excelência de Clube de Lions Internacional.\n\n🌟 Atenção: os clubes que participarem de todos os treinamentos promovidos pelo Distrito também serão reconhecidos com uma premiação especial.\n\n✨ Contamos com a participação de todos para fazermos do Ano Leonístico 2026/2027 um período de aprendizado, comprometimento e excelência no servir. Juntos, somos mais fortes!",
-        "locationType": "virtual",
-        "onlineUrl": "https://meet.google.com/xhy-jrox-hdu"
-      },
-      {
-        "id": "e_ms40xn7s_ta6vir",
-        "name": "💰 Treinamento para Tesoureiro (a)",
-        "date": "2026-07-20",
-        "time": "19:30",
-        "location": "",
-        "status": "Confirmado",
-        "description": "No dia 20 de julho, acontecerá o treinamento para Tesoureiro(a) de Clube, que será conduzido pelo PDG José Carlos Stipp.\n\n💼 Este treinamento é fundamental para quem exerce a função de Tesoureiro(a), mas todos os associados são convidados e incentivados a participar, independentemente de ocuparem cargos no clube.\n\n🤝 Organizem a participação em seus clubes e incentivem a presença de todos. Quanto mais preparados estivermos, mais eficiente e transparente será a gestão dos nossos clubes.\n\n🏆 Lembramos que a participação nos treinamentos é um dos critérios obrigatórios para a conquista do Prêmio Excelência de Clube de Lions Internacional.\n\n🌟 Atenção: os clubes que participarem de todos os treinamentos promovidos pelo Distrito também serão reconhecidos com uma premiação especial.\n\n✨ Contamos com a participação de todos para fazermos do Ano Leonístico 2026/2027 um período de muito aprendizado, compromisso e excelência no servir!",
-        "locationType": "virtual",
-        "onlineUrl": "https://meet.google.com/qwy-meka-csd"
-      },
-      {
-        "id": "e_ms40yc7x_zgesz5",
-        "name": "🖋️ Treinamento para Assessor (a) de Sócios",
-        "date": "2026-07-22",
-        "time": "19:30",
-        "location": "",
-        "status": "Confirmado",
-        "description": "No dia 22 de julho, acontecerá o treinamento para Assessor(a) de Sócios de Clube, que será conduzido pela PDG MJF Maria Helena A. C. Leite.\n\n📚 Este treinamento é de grande importância para quem exerce a função de Assessor(a) de Sócios, mas todos os associados são convidados e incentivados a participar, independentemente de ocuparem cargos no clube.\n\n🤝 Organizem a participação em seus clubes e mobilizem o maior número possível de companheiros. O conhecimento compartilhado fortalece nossos clubes e amplia nossa capacidade de servir.\n\n🏆 Lembramos que a participação nos treinamentos é um dos critérios obrigatórios para a conquista do Prêmio Excelência de Clube de Lions Internacional.\n\n🌟 Atenção: o Distrito também premiará os clubes que participarem de todos os treinamentos realizados ao longo do Ano Leonístico.\n\n✨ Contamos com a participação de todos para construirmos um Ano Leonístico 2026/2027 de muito aprendizado, união e excelentes resultados!",
-        "locationType": "virtual",
-        "onlineUrl": "https://meet.google.com/nbe-xuxm-pdz"
-      },
-      {
-        "id": "e_ms40yx93_bvraad",
-        "name": "💼 Treinamento para Coordenador(a) de LCIF de Clube",
-        "date": "2026-07-27",
-        "time": "19:30",
-        "location": "",
-        "status": "Confirmado",
-        "description": "No dia 27 de julho, teremos o treinamento para Coordenador(a) de LCIF de Clube, que será conduzido pelo PDG MJF Frednes C. Leite.\n\n📚 Embora seja um treinamento essencial para quem exerce a função de Coordenador(a) de LCIF, todos os associados são convidados e incentivados a participar, independentemente de ocuparem cargos no clube.\n\n🤝 Agendem essa participação em seus clubes e mobilizem o maior número possível de companheiros. Quanto mais preparados estivermos, mais forte será o nosso serviço à comunidade.\n\n🏆 Lembramos que a participação nos treinamentos é um dos critérios obrigatórios para a conquista do Prêmio Excelência de Clube de Lions Internacional.\n\n✨ Contamos com a presença de todos para iniciarmos o Ano Leonístico 2026/2027 ainda mais capacitados e prontos para realizar um excelente trabalho em favor do servir.",
-        "locationType": "virtual",
-        "onlineUrl": "https://meet.google.com/tin-bcgt-wmd"
-      },
-      {
         "id": "e_ms7t93m7_8soh1r",
         "name": "🐷 Organização do Porco no Rolete",
         "date": "2026-08-01",
@@ -284,28 +229,6 @@
         "description": "Separação das prendas 🎁\nOrganização das mesas 🪑\nPreparação dos detalhes da estrutura do evento 🏕️\nOrientações para as equipes de apoio 👥\nOrganização dos materiais necessários 📦\nAlinhamento dos últimos detalhes ✔️",
         "locationType": "physical",
         "onlineUrl": ""
-      },
-      {
-        "id": "e_msja1l7l_gjgjn6",
-        "name": "💻 Treinamento de Tecnologia da Informação (TI)",
-        "date": "2026-08-10",
-        "time": "19:30",
-        "location": "",
-        "status": "Confirmado",
-        "description": "📅 No dia 10 de agosto (segunda-feira), teremos o treinamento de Tecnologia da Informação (TI), que será conduzido pelo CL João Augusto Batista de Paula (LC Cândido Mota).\n\n💻 Este treinamento é de extrema importância para os(as) Assessores(as) de Marketing dos Clubes, mas é aberto e recomendado a TODOS os associados, independentemente de exercerem cargos. Quanto maior a participação, mais fortalecemos o trabalho dos nossos Clubes! 🤝\n\n📌 Organizem-se em seus Clubes e incentivem a participação de todos!\n\n🏆 Lembramos que os treinamentos são critérios obrigatórios para a conquista do Prêmio Excelência de Clube de Lions Internacional.\n\n🎖️ E tem mais: o Distrito premiará os Clubes que participarem de todos os treinamentos do Ano Leonístico 2026/2027!\n\n💙 Contamos com a presença e o comprometimento de todos para fazermos um excelente trabalho neste AL 2026/2027.\n\n🙌 Sua participação é fundamental! Esperamos vocês! 🦁",
-        "locationType": "virtual",
-        "onlineUrl": "https://meet.google.com/buv-cdin-bem"
-      },
-      {
-        "id": "e_msja259t_ohl7yt",
-        "name": "📊 Treinamento de Métricas e Portal Lions",
-        "date": "2026-08-11",
-        "time": "19:30",
-        "location": "",
-        "status": "Confirmado",
-        "description": "📅 No dia 11 de agosto (terça-feira), teremos o treinamento de Métricas e Portal Lions, que será conduzido pela PMJF Karina Casanova Lima.\n\n📊 Este treinamento é de extrema importância para os(as) Secretários(as) dos Clubes, mas é aberto e recomendado a TODOS os associados, independentemente de exercerem cargos. Conhecer as métricas e utilizar corretamente o Portal Lions fortalece a gestão do Clube e contribui para o sucesso de nossas ações! 🤝\n\n📌 Organizem-se em seus Clubes e incentivem a participação de todos!\n\n🏆 Lembramos que os treinamentos são critérios obrigatórios para a conquista do Prêmio Excelência de Clube de Lions Internacional.\n\n🎖️ E tem mais: o Distrito premiará os Clubes que participarem de todos os treinamentos do Ano Leonístico 2026/2027!\n\n💙 Contamos com a presença e o comprometimento de todos para realizarmos um excelente trabalho neste AL 2026/2027.\n\n🙌 Sua participação faz a diferença! Esperamos vocês! 🦁",
-        "locationType": "virtual",
-        "onlineUrl": "https://meet.google.com/wbj-munk-cmn"
       },
       {
         "id": "e_mtdrqddx_ftei99",
@@ -327,39 +250,6 @@
         "status": "Confirmado",
         "description": "**✨ MJF OLCY GUILHERME POMPEO SANCHES, acompanhado da MJF EDNA.**\n\n🤝 Queridos companheiros!\n\nNo dia 11 de outubro, teremos a honra e a alegria de receber, em nossa sede, a visita oficial do Governador do Distrito LB-1. Será um momento especial de integração, união e fortalecimento dos ideais do Leonismo. 🦁\n\n💛 Contamos com a presença de todos para prestigiar esse importante encontro e demonstrar o espírito de companheirismo, dedicação e união que fazem a força do nosso clube!\n\n**🍽️ Almoço do dia: a combinar.**\n\n🙏 Desde já, agradecemos a participação e o comprometimento de cada companheiro.\n\n🦁 A presença de todos é muito importante! Juntos, somos mais fortes! 💙💛",
         "locationType": "physical",
-        "onlineUrl": ""
-      },
-      {
-        "id": "e_mv5fvx6p_pjtrhw",
-        "name": "🦁✨ O TREINAMENTO MAIS ESPERADO CHEGOU! ✨🦁",
-        "date": "2026-10-19",
-        "time": "19:30",
-        "location": "",
-        "status": "Confirmado",
-        "description": "🎓 PROGRAMA LEÃO ORIENTADOR CERTIFICADO 🏆\n\n📚 Serão 3 dias de muito aprendizado, conhecimento e crescimento leonístico! Uma oportunidade imperdível para fortalecer nossa liderança e contribuir ainda mais para o sucesso dos nossos clubes! 💛💙\n\n📢 ATENÇÃO, PRESIDENTES E ASSOCIADOS DO DISTRITO LB-1!\n\nO DG Olcy solicita que TODOS os Lions Clubes do Distrito LB-1 tenham um Leão Orientador Certificado! 🦁👏\n\nPor isso, pedimos a cada Presidente de Clube que indique no mínimo 1 associado para participar desse importante treinamento.\n\n💡 Mas atenção: a participação não se limita aos indicados pelos Presidentes! Todos os associados interessados, independentemente de indicação, estão convidados a se inscrever e aproveitar essa excelente oportunidade de aprendizado e desenvolvimento! 🚀📖\n\n📲 QUER PARTICIPAR? FAÇA SUA INSCRIÇÃO!\n\nEntre em contato com a PDG Alexandrina Isabel, GLT do Distrito, para obter informações e realizar sua inscrição.\n\n🤝 Vamos juntos fortalecer nossas lideranças, preparar novos Leões Orientadores e construir clubes cada vez mais fortes e atuantes!\n\n🦁💛💙 Liderança, conhecimento e compromisso com o Leonismo!\n\n✨ NÃO FIQUE DE FORA! PARTICIPE! ✨",
-        "locationType": "virtual",
-        "onlineUrl": ""
-      },
-      {
-        "id": "e_mv5fwiu3_9rpqh1",
-        "name": "🦁✨ O TREINAMENTO MAIS ESPERADO CHEGOU! ✨🦁",
-        "date": "2026-10-20",
-        "time": "19:30",
-        "location": "",
-        "status": "Confirmado",
-        "description": "🎓 PROGRAMA LEÃO ORIENTADOR CERTIFICADO 🏆\n\n📚 Serão 3 dias de muito aprendizado, conhecimento e crescimento leonístico! Uma oportunidade imperdível para fortalecer nossa liderança e contribuir ainda mais para o sucesso dos nossos clubes! 💛💙\n\n📢 ATENÇÃO, PRESIDENTES E ASSOCIADOS DO DISTRITO LB-1!\n\nO DG Olcy solicita que TODOS os Lions Clubes do Distrito LB-1 tenham um Leão Orientador Certificado! 🦁👏\n\nPor isso, pedimos a cada Presidente de Clube que indique no mínimo 1 associado para participar desse importante treinamento.\n\n💡 Mas atenção: a participação não se limita aos indicados pelos Presidentes! Todos os associados interessados, independentemente de indicação, estão convidados a se inscrever e aproveitar essa excelente oportunidade de aprendizado e desenvolvimento! 🚀📖\n\n📲 QUER PARTICIPAR? FAÇA SUA INSCRIÇÃO!\n\nEntre em contato com a PDG Alexandrina Isabel, GLT do Distrito, para obter informações e realizar sua inscrição.\n\n🤝 Vamos juntos fortalecer nossas lideranças, preparar novos Leões Orientadores e construir clubes cada vez mais fortes e atuantes!\n\n🦁💛💙 Liderança, conhecimento e compromisso com o Leonismo!\n\n✨ NÃO FIQUE DE FORA! PARTICIPE! ✨",
-        "locationType": "virtual",
-        "onlineUrl": ""
-      },
-      {
-        "id": "e_mv5fwz63_v1rtws",
-        "name": "🦁✨ O TREINAMENTO MAIS ESPERADO CHEGOU! ✨🦁",
-        "date": "2026-10-21",
-        "time": "19:30",
-        "location": "",
-        "status": "Confirmado",
-        "description": "🎓 PROGRAMA LEÃO ORIENTADOR CERTIFICADO 🏆\n\n📚 Serão 3 dias de muito aprendizado, conhecimento e crescimento leonístico! Uma oportunidade imperdível para fortalecer nossa liderança e contribuir ainda mais para o sucesso dos nossos clubes! 💛💙\n\n📢 ATENÇÃO, PRESIDENTES E ASSOCIADOS DO DISTRITO LB-1!\n\nO DG Olcy solicita que TODOS os Lions Clubes do Distrito LB-1 tenham um Leão Orientador Certificado! 🦁👏\n\nPor isso, pedimos a cada Presidente de Clube que indique no mínimo 1 associado para participar desse importante treinamento.\n\n💡 Mas atenção: a participação não se limita aos indicados pelos Presidentes! Todos os associados interessados, independentemente de indicação, estão convidados a se inscrever e aproveitar essa excelente oportunidade de aprendizado e desenvolvimento! 🚀📖\n\n📲 QUER PARTICIPAR? FAÇA SUA INSCRIÇÃO!\n\nEntre em contato com a PDG Alexandrina Isabel, GLT do Distrito, para obter informações e realizar sua inscrição.\n\n🤝 Vamos juntos fortalecer nossas lideranças, preparar novos Leões Orientadores e construir clubes cada vez mais fortes e atuantes!\n\n🦁💛💙 Liderança, conhecimento e compromisso com o Leonismo!\n\n✨ NÃO FIQUE DE FORA! PARTICIPE! ✨",
-        "locationType": "virtual",
         "onlineUrl": ""
       },
       {
@@ -451,6 +341,128 @@
         "locationType": "physical",
         "onlineUrl": "",
         "status": "Concluído"
+      }
+    ],
+    "trainings": [
+      {
+        "id": "tr_mx7iodsw_zmmnl4",
+        "title": "🦁✨ O TREINAMENTO MAIS ESPERADO CHEGOU! ✨",
+        "date": "2026-10-21",
+        "time": "19:30",
+        "location": "",
+        "status": "Confirmado",
+        "details": "🎓 PROGRAMA LEÃO ORIENTADOR CERTIFICADO 🏆\n\n📚 Serão 3 dias de muito aprendizado, conhecimento e crescimento leonístico! Uma oportunidade imperdível para fortalecer nossa liderança e contribuir ainda mais para o sucesso dos nossos clubes! 💛💙\n\n📢 ATENÇÃO, PRESIDENTES E ASSOCIADOS DO DISTRITO LB-1!\n\nO DG Olcy solicita que TODOS os Lions Clubes do Distrito LB-1 tenham um Leão Orientador Certificado! 🦁👏\n\nPor isso, pedimos a cada Presidente de Clube que indique no mínimo 1 associado para participar desse importante treinamento.\n\n💡 Mas atenção: a participação não se limita aos indicados pelos Presidentes! Todos os associados interessados, independentemente de indicação, estão convidados a se inscrever e aproveitar essa excelente oportunidade de aprendizado e desenvolvimento! 🚀📖\n\n📲 QUER PARTICIPAR? FAÇA SUA INSCRIÇÃO!\n\nEntre em contato com a PDG Alexandrina Isabel, GLT do Distrito, para obter informações e realizar sua inscrição.\n\n🤝 Vamos juntos fortalecer nossas lideranças, preparar novos Leões Orientadores e construir clubes cada vez mais fortes e atuantes!\n\n🦁💛💙 Liderança, conhecimento e compromisso com o Leonismo!\n\n✨ NÃO FIQUE DE FORA! PARTICIPE! ✨",
+        "description": "",
+        "locationType": "virtual",
+        "onlineUrl": ""
+      },
+      {
+        "id": "tr_mx7ipcmr_1fqloa",
+        "title": "🦁✨ O TREINAMENTO MAIS ESPERADO CHEGOU! ✨🦁",
+        "date": "2026-10-20",
+        "time": "19:30",
+        "location": "",
+        "status": "Confirmado",
+        "details": "🎓 PROGRAMA LEÃO ORIENTADOR CERTIFICADO 🏆\n\n📚 Serão 3 dias de muito aprendizado, conhecimento e crescimento leonístico! Uma oportunidade imperdível para fortalecer nossa liderança e contribuir ainda mais para o sucesso dos nossos clubes! 💛💙\n\n📢 ATENÇÃO, PRESIDENTES E ASSOCIADOS DO DISTRITO LB-1!\n\nO DG Olcy solicita que TODOS os Lions Clubes do Distrito LB-1 tenham um Leão Orientador Certificado! 🦁👏\n\nPor isso, pedimos a cada Presidente de Clube que indique no mínimo 1 associado para participar desse importante treinamento.\n\n💡 Mas atenção: a participação não se limita aos indicados pelos Presidentes! Todos os associados interessados, independentemente de indicação, estão convidados a se inscrever e aproveitar essa excelente oportunidade de aprendizado e desenvolvimento! 🚀📖\n\n📲 QUER PARTICIPAR? FAÇA SUA INSCRIÇÃO!\n\nEntre em contato com a PDG Alexandrina Isabel, GLT do Distrito, para obter informações e realizar sua inscrição.\n\n🤝 Vamos juntos fortalecer nossas lideranças, preparar novos Leões Orientadores e construir clubes cada vez mais fortes e atuantes!\n\n🦁💛💙 Liderança, conhecimento e compromisso com o Leonismo!\n\n✨ NÃO FIQUE DE FORA! PARTICIPE! ✨",
+        "description": "",
+        "locationType": "virtual",
+        "onlineUrl": ""
+      },
+      {
+        "id": "tr_mx7iq8pd_c4rm72",
+        "title": "🦁✨ O TREINAMENTO MAIS ESPERADO CHEGOU! ✨🦁",
+        "date": "2026-10-19",
+        "time": "19:30",
+        "location": "",
+        "status": "Confirmado",
+        "details": "🎓 PROGRAMA LEÃO ORIENTADOR CERTIFICADO 🏆\n\n📚 Serão 3 dias de muito aprendizado, conhecimento e crescimento leonístico! Uma oportunidade imperdível para fortalecer nossa liderança e contribuir ainda mais para o sucesso dos nossos clubes! 💛💙\n\n📢 ATENÇÃO, PRESIDENTES E ASSOCIADOS DO DISTRITO LB-1!\n\nO DG Olcy solicita que TODOS os Lions Clubes do Distrito LB-1 tenham um Leão Orientador Certificado! 🦁👏\n\nPor isso, pedimos a cada Presidente de Clube que indique no mínimo 1 associado para participar desse importante treinamento.\n\n💡 Mas atenção: a participação não se limita aos indicados pelos Presidentes! Todos os associados interessados, independentemente de indicação, estão convidados a se inscrever e aproveitar essa excelente oportunidade de aprendizado e desenvolvimento! 🚀📖\n\n📲 QUER PARTICIPAR? FAÇA SUA INSCRIÇÃO!\n\nEntre em contato com a PDG Alexandrina Isabel, GLT do Distrito, para obter informações e realizar sua inscrição.\n\n🤝 Vamos juntos fortalecer nossas lideranças, preparar novos Leões Orientadores e construir clubes cada vez mais fortes e atuantes!\n\n🦁💛💙 Liderança, conhecimento e compromisso com o Leonismo!\n\n✨ NÃO FIQUE DE FORA! PARTICIPE! ✨",
+        "description": "",
+        "locationType": "virtual",
+        "onlineUrl": ""
+      },
+      {
+        "id": "tr_mx7j4cde_wdemkx",
+        "title": "📊 Treinamento de Métricas e Portal Lions",
+        "date": "2026-08-11",
+        "time": "19:30",
+        "location": "",
+        "status": "Confirmado",
+        "details": "📅 No dia 11 de agosto (terça-feira), teremos o treinamento de Métricas e Portal Lions, que será conduzido pela PMJF Karina Casanova Lima.\n\n📊 Este treinamento é de extrema importância para os(as) Secretários(as) dos Clubes, mas é aberto e recomendado a TODOS os associados, independentemente de exercerem cargos. Conhecer as métricas e utilizar corretamente o Portal Lions fortalece a gestão do Clube e contribui para o sucesso de nossas ações! 🤝\n\n📌 Organizem-se em seus Clubes e incentivem a participação de todos!\n\n🏆 Lembramos que os treinamentos são critérios obrigatórios para a conquista do Prêmio Excelência de Clube de Lions Internacional.\n\n🎖️ E tem mais: o Distrito premiará os Clubes que participarem de todos os treinamentos do Ano Leonístico 2026/2027!\n\n💙 Contamos com a presença e o comprometimento de todos para realizarmos um excelente trabalho neste AL 2026/2027.\n\n🙌 Sua participação faz a diferença! Esperamos vocês! 🦁",
+        "description": "",
+        "locationType": "virtual",
+        "onlineUrl": "https://meet.google.com/wbj-munk-cmn"
+      },
+      {
+        "id": "tr_mx7j4xjt_tr73pp",
+        "title": "💻 Treinamento de Tecnologia da Informação (TI)",
+        "date": "2026-08-10",
+        "time": "19:30",
+        "location": "",
+        "status": "Confirmado",
+        "details": "📅 No dia 10 de agosto (segunda-feira), teremos o treinamento de Tecnologia da Informação (TI), que será conduzido pelo CL João Augusto Batista de Paula (LC Cândido Mota).\n\n💻 Este treinamento é de extrema importância para os(as) Assessores(as) de Marketing dos Clubes, mas é aberto e recomendado a TODOS os associados, independentemente de exercerem cargos. Quanto maior a participação, mais fortalecemos o trabalho dos nossos Clubes! 🤝\n\n📌 Organizem-se em seus Clubes e incentivem a participação de todos!\n\n🏆 Lembramos que os treinamentos são critérios obrigatórios para a conquista do Prêmio Excelência de Clube de Lions Internacional.\n\n🎖️ E tem mais: o Distrito premiará os Clubes que participarem de todos os treinamentos do Ano Leonístico 2026/2027!\n\n💙 Contamos com a presença e o comprometimento de todos para fazermos um excelente trabalho neste AL 2026/2027.\n\n🙌 Sua participação é fundamental! Esperamos vocês! 🦁",
+        "description": "",
+        "locationType": "virtual",
+        "onlineUrl": "https://meet.google.com/buv-cdin-bem"
+      },
+      {
+        "id": "tr_mx7j5jdq_aqp5hh",
+        "title": "💼 Treinamento para Coordenador(a) de LCIF de Clube",
+        "date": "2026-07-27",
+        "time": "19:30",
+        "location": "",
+        "status": "Confirmado",
+        "details": "No dia 27 de julho, teremos o treinamento para Coordenador(a) de LCIF de Clube, que será conduzido pelo PDG MJF Frednes C. Leite.\n\n📚 Embora seja um treinamento essencial para quem exerce a função de Coordenador(a) de LCIF, todos os associados são convidados e incentivados a participar, independentemente de ocuparem cargos no clube.\n\n🤝 Agendem essa participação em seus clubes e mobilizem o maior número possível de companheiros. Quanto mais preparados estivermos, mais forte será o nosso serviço à comunidade.\n\n🏆 Lembramos que a participação nos treinamentos é um dos critérios obrigatórios para a conquista do Prêmio Excelência de Clube de Lions Internacional.\n\n✨ Contamos com a presença de todos para iniciarmos o Ano Leonístico 2026/2027 ainda mais capacitados e prontos para realizar um excelente trabalho em favor do servir.",
+        "description": "",
+        "locationType": "virtual",
+        "onlineUrl": "https://meet.google.com/tin-bcgt-wmd"
+      },
+      {
+        "id": "tr_mx7j620c_b4j4ca",
+        "title": "🖋️ Treinamento para Assessor (a) de Sócios",
+        "date": "2026-07-22",
+        "time": "19:30",
+        "location": "",
+        "status": "Confirmado",
+        "details": "No dia 22 de julho, acontecerá o treinamento para Assessor(a) de Sócios de Clube, que será conduzido pela PDG MJF Maria Helena A. C. Leite.\n\n📚 Este treinamento é de grande importância para quem exerce a função de Assessor(a) de Sócios, mas todos os associados são convidados e incentivados a participar, independentemente de ocuparem cargos no clube.\n\n🤝 Organizem a participação em seus clubes e mobilizem o maior número possível de companheiros. O conhecimento compartilhado fortalece nossos clubes e amplia nossa capacidade de servir.\n\n🏆 Lembramos que a participação nos treinamentos é um dos critérios obrigatórios para a conquista do Prêmio Excelência de Clube de Lions Internacional.\n\n🌟 Atenção: o Distrito também premiará os clubes que participarem de todos os treinamentos realizados ao longo do Ano Leonístico.\n\n✨ Contamos com a participação de todos para construirmos um Ano Leonístico 2026/2027 de muito aprendizado, união e excelentes resultados!",
+        "description": "",
+        "locationType": "virtual",
+        "onlineUrl": "https://meet.google.com/nbe-xuxm-pdz"
+      },
+      {
+        "id": "tr_mx7j6mev_77a5d1",
+        "title": "💰 Treinamento para Tesoureiro (a)",
+        "date": "2026-07-20",
+        "time": "19:30",
+        "location": "",
+        "status": "Confirmado",
+        "details": "No dia 20 de julho, acontecerá o treinamento para Tesoureiro(a) de Clube, que será conduzido pelo PDG José Carlos Stipp.\n\n💼 Este treinamento é fundamental para quem exerce a função de Tesoureiro(a), mas todos os associados são convidados e incentivados a participar, independentemente de ocuparem cargos no clube.\n\n🤝 Organizem a participação em seus clubes e incentivem a presença de todos. Quanto mais preparados estivermos, mais eficiente e transparente será a gestão dos nossos clubes.\n\n🏆 Lembramos que a participação nos treinamentos é um dos critérios obrigatórios para a conquista do Prêmio Excelência de Clube de Lions Internacional.\n\n🌟 Atenção: os clubes que participarem de todos os treinamentos promovidos pelo Distrito também serão reconhecidos com uma premiação especial.\n\n✨ Contamos com a participação de todos para fazermos do Ano Leonístico 2026/2027 um período de muito aprendizado, compromisso e excelência no servir!",
+        "description": "",
+        "locationType": "virtual",
+        "onlineUrl": "https://meet.google.com/qwy-meka-csd"
+      },
+      {
+        "id": "tr_mx7j72de_0h5ht5",
+        "title": "✍️ Treinamento para Secretário (a)",
+        "date": "2026-07-15",
+        "time": "19:30",
+        "location": "",
+        "status": "Confirmado",
+        "details": "No dia 15 de julho, acontecerá o treinamento para Secretário(a) de Clube, que será conduzido pela PMJF Karina Casanova Lima.\n\n📚 Este treinamento é essencial para quem exerce a função de Secretário(a), mas todos os associados são convidados e incentivados a participar, independentemente de ocuparem cargos no clube.\n\n🤝 Organizem a participação em seus clubes e incentivem a presença de todos. A capacitação fortalece a administração dos clubes e contribui para um Ano Leonístico ainda mais produtivo e organizado.\n\n🏆 Lembramos que a participação nos treinamentos é um dos critérios obrigatórios para a conquista do Prêmio Excelência de Clube de Lions Internacional.\n\n🌟 Atenção: os clubes que participarem de todos os treinamentos promovidos pelo Distrito também serão reconhecidos com uma premiação especial.\n\n✨ Contamos com a participação de todos para fazermos do Ano Leonístico 2026/2027 um período de aprendizado, comprometimento e excelência no servir. Juntos, somos mais fortes!",
+        "description": "",
+        "locationType": "virtual",
+        "onlineUrl": "https://meet.google.com/xhy-jrox-hdu"
+      },
+      {
+        "id": "tr_mx7j7lkw_n7jrut",
+        "title": "💼 Treinamento para Presidente",
+        "date": "2026-07-13",
+        "time": "19:30",
+        "location": "",
+        "status": "Confirmado",
+        "details": "No dia 13 de julho, acontecerá o treinamento para Presidente de Clube, que será conduzido pela PDG PMJF Alexandrina Isabel.\n\n🎯 Este treinamento é indispensável para quem exercerá a presidência do clube, mas todos os associados são convidados e incentivados a participar, independentemente de ocuparem cargos. O conhecimento compartilhado fortalece a liderança e contribui para o sucesso de todo o clube.\n\n🤝 Organizem a participação em seus clubes e mobilizem o maior número possível de companheiros. Juntos, estaremos mais preparados para enfrentar os desafios e ampliar o impacto do nosso servir.\n\n🏆 A participação nos treinamentos é um dos critérios obrigatórios para a conquista do Prêmio Excelência de Clube de Lions Internacional.\n\n🌟 Importante: o Distrito também reconhecerá e premiará os clubes que participarem de todos os treinamentos promovidos durante o Ano Leonístico.\n\n✨ Contamos com a presença de todos para construirmos um Ano Leonístico 2026/2027 de liderança, capacitação, união e grandes realizações. Sua participação faz a diferença!",
+        "description": "",
+        "locationType": "virtual",
+        "onlineUrl": "https://meet.google.com/dbr-mawf-bgh"
       }
     ],
     "notices": [
@@ -633,7 +645,6 @@
         "startsOn": "2026-07-01",
         "endsOn": "2027-06-30"
       }
-    ],
-    "trainings": []
+    ]
   }
 }
