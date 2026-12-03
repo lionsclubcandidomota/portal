@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:20:57.407Z",
+  "updatedAt": "2026-12-03T19:21:36.893Z",
   "app": "Portal público do Lions Clube de Cândido Mota",
   "version": "public-1.1.1",
   "data": {
@@ -253,17 +253,6 @@
         "onlineUrl": ""
       },
       {
-        "id": "e_mx7h97n2_saqa0d",
-        "name": "II Reunião do Conselho Distrital do DLB-1",
-        "date": "2026-11-21",
-        "time": "08:00",
-        "location": "Sede Lions Paraguaçu Paulista",
-        "status": "Confirmado",
-        "description": "",
-        "locationType": "physical",
-        "onlineUrl": ""
-      },
-      {
         "id": "e_mx7o1jrc_c4rvo5",
         "name": "🦁 Cerimônia de Posse da Nova Diretoria – AL 2026/2027",
         "date": "2026-06-20",
@@ -359,6 +348,17 @@
         "time": "20:00",
         "location": "Sede Apae Cândido Mota",
         "theme": "🦁 Reunião de Alinhamento",
+        "notes": "",
+        "locationType": "physical",
+        "onlineUrl": "",
+        "status": "Confirmado"
+      },
+      {
+        "id": "e_mx7h97n2_saqa0d",
+        "date": "2026-11-21",
+        "time": "08:00",
+        "location": "Sede Lions Paraguaçu Paulista",
+        "theme": "II Reunião do Conselho Distrital do DLB-1",
         "notes": "",
         "locationType": "physical",
         "onlineUrl": "",
