@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T12:33:43.329Z",
+  "updatedAt": "2026-12-03T12:33:50.655Z",
   "app": "Portal público do Lions Clube de Cândido Mota",
   "version": "public-1.1.1",
   "data": {
@@ -284,17 +284,6 @@
         "description": "Separação das prendas 🎁\nOrganização das mesas 🪑\nPreparação dos detalhes da estrutura do evento 🏕️\nOrientações para as equipes de apoio 👥\nOrganização dos materiais necessários 📦\nAlinhamento dos últimos detalhes ✔️",
         "locationType": "physical",
         "onlineUrl": ""
-      },
-      {
-        "id": "e_msja1l7l_gjgjn6",
-        "name": "💻 Treinamento de Tecnologia da Informação (TI)",
-        "date": "2026-08-10",
-        "time": "19:30",
-        "location": "",
-        "status": "Confirmado",
-        "description": "📅 No dia 10 de agosto (segunda-feira), teremos o treinamento de Tecnologia da Informação (TI), que será conduzido pelo CL João Augusto Batista de Paula (LC Cândido Mota).\n\n💻 Este treinamento é de extrema importância para os(as) Assessores(as) de Marketing dos Clubes, mas é aberto e recomendado a TODOS os associados, independentemente de exercerem cargos. Quanto maior a participação, mais fortalecemos o trabalho dos nossos Clubes! 🤝\n\n📌 Organizem-se em seus Clubes e incentivem a participação de todos!\n\n🏆 Lembramos que os treinamentos são critérios obrigatórios para a conquista do Prêmio Excelência de Clube de Lions Internacional.\n\n🎖️ E tem mais: o Distrito premiará os Clubes que participarem de todos os treinamentos do Ano Leonístico 2026/2027!\n\n💙 Contamos com a presença e o comprometimento de todos para fazermos um excelente trabalho neste AL 2026/2027.\n\n🙌 Sua participação é fundamental! Esperamos vocês! 🦁",
-        "locationType": "virtual",
-        "onlineUrl": "https://meet.google.com/buv-cdin-bem"
       },
       {
         "id": "e_mtdrqddx_ftei99",
