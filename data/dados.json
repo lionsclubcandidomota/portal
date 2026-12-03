@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:11:49.761Z",
+  "updatedAt": "2026-12-03T19:20:57.407Z",
   "app": "Portal público do Lions Clube de Cândido Mota",
   "version": "public-1.1.1",
   "data": {
@@ -270,6 +270,17 @@
         "time": "08:00",
         "location": "Sede Apae Cândido Mota",
         "status": "Confirmado",
+        "description": "",
+        "locationType": "physical",
+        "onlineUrl": ""
+      },
+      {
+        "id": "m_mx7h5qjq_1qhrft",
+        "name": "1ª Reunião do Comitê Consultivo da Governadora da Divisão \"A-2\" do Distrito LB-1 AL 2026/2027",
+        "date": "2026-12-01",
+        "time": "20:00",
+        "location": "Sede Lions Paraguaçu Paulista",
+        "status": "Concluído",
         "description": "",
         "locationType": "physical",
         "onlineUrl": ""
