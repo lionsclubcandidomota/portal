@@ -45,7 +45,8 @@ if (!/\.ui-icon\{[^}]*fill:none;[^}]*stroke:currentColor;[^}]*stroke-width:/s.te
   throw new Error('Os ícones públicos precisam ser renderizados por traço (stroke), não por fill.');
 }
 
-if (!/const trainings = \(state\.data\.trainings \|\| \[\]\)/.test(js) || !/Treinamento/.test(js)) throw new Error('A agenda pública deve carregar e identificar treinamentos.');
+if (!/const trainings = \(Array\.isArray\(state\.data\?\.trainings\) \? state\.data\.trainings : \[\]\)/.test(js) || !/Treinamento/.test(js)) throw new Error('A agenda pública deve carregar e identificar treinamentos.');
+if (!/agenda-item-\$\{escapeHtml\(item\.type\)\}/.test(js) || !/data-appt/.test(js)) throw new Error('A agenda deve identificar e permitir abrir os detalhes dos treinamentos.');
 if (!/function birthdayRelativeDays\(/.test(js) || !/if \(aUpcoming !== bUpcoming\) return aUpcoming \? -1 : 1;/.test(js) || !/return bDays - aDays/.test(js)) {
   throw new Error('A ordenação pública de aniversários deve priorizar próximos e depois os já ocorridos, do mais recente ao mais antigo.');
 }

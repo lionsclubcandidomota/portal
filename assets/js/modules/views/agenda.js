@@ -106,7 +106,7 @@ function renderAgendaList() {
   document.getElementById('agendaContent').innerHTML = shown.length
     ? `<div class="agenda-list">${shown.map(item => {
       const date = parseLocalDate(item.date);
-      return `<article class="agenda-item ${item.date < today ? 'agenda-item-past' : ''}">
+      return `<article class="agenda-item agenda-item-${escapeHtml(item.type)} ${item.date < today ? 'agenda-item-past' : ''}">
         <div class="agenda-date"><strong>${String(date.getDate()).padStart(2, '0')}</strong><span>${new Intl.DateTimeFormat('pt-BR', { month: 'short' }).format(date).replace('.', '')}</span></div>
         <div class="agenda-main"><span class="agenda-type">${item.type === 'meeting' ? icon('handshake') + ' Reunião' : item.type === 'training' ? icon('file-text') + ' Treinamento' : icon('calendar') + ' Evento'}</span><h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(item.time || 'Horário não informado')} · ${appointmentLocation(item)}</p><small>${escapeHtml(item.status || 'Confirmado')}</small></div>
         <button class="btn btn-ghost" type="button" data-appt="${escapeHtml(item.type)}:${escapeHtml(item.id)}">Ver detalhes</button>

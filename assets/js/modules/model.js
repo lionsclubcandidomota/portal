@@ -49,13 +49,13 @@ export function currentMonthBirthdays() {
 }
 
 export function appointments() {
-  const events = state.data.events.map(event => ({
+  const events = (Array.isArray(state.data?.events) ? state.data.events : []).map(event => ({
     ...event, type: 'event', title: event.name, details: event.description
   }));
-  const meetings = state.data.meetings.map(meeting => ({
+  const meetings = (Array.isArray(state.data?.meetings) ? state.data.meetings : []).map(meeting => ({
     ...meeting, type: 'meeting', title: meeting.theme || 'Reunião', details: meeting.notes
   }));
-  const trainings = (state.data.trainings || []).map(training => ({
+  const trainings = (Array.isArray(state.data?.trainings) ? state.data.trainings : []).map(training => ({
     ...training, type: 'training', title: training.title || training.theme || 'Treinamento',
     details: training.details || training.description || training.notes
   }));

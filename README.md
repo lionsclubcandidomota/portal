@@ -177,3 +177,13 @@ npm test
 - Os treinamentos recebem identificação própria nos detalhes, na listagem e no resumo da agenda.
 - A estrutura pública aceita somente os dados da coleção `trainings`, sem incluir informações internas de frequência.
 - Validador atualizado para reconhecer a nova coleção pública.
+
+
+## Revisão 1.1.17 — Integração final dos treinamentos
+
+- Agenda pública consome a coleção `data.trainings` publicada pela Gestão do Portal.
+- Treinamentos aparecem na listagem e no calendário, com acesso aos detalhes e opção de adicionar ao calendário pessoal.
+- O resumo da Agenda contabiliza treinamentos separadamente.
+- Cards preservam a estrutura visual comum da agenda, com identificação roxa discreta para treinamento.
+- A leitura das coleções de eventos, reuniões e treinamentos tolera listas ausentes sem interromper a página.
+- Atualizados os identificadores de cache dos módulos para evitar servir JavaScript antigo após a publicação.

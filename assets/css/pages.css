@@ -651,6 +651,18 @@ html[data-theme="dark"] .leaders-hero option{background:#172638;color:#fff}
   letter-spacing:.02em;
   text-transform:uppercase;
 }
+
+/* Treinamentos mantêm o card padrão da agenda, com identificação própria. */
+.agenda-item-training .agenda-type{color:#7651a8}
+.agenda-item-training .agenda-date{
+  border-color:color-mix(in srgb,#7651a8 22%,var(--border));
+  background:color-mix(in srgb,#7651a8 10%,var(--surface));
+  color:#7651a8;
+}
+.calendar-event[data-appt^="training:"]{
+  background:color-mix(in srgb,#7651a8 12%,var(--surface));
+  color:#7651a8;
+}
 .calendar-shell{
   overflow:hidden;
   border:1px solid var(--border);
