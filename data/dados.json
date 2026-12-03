@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T12:25:35.639Z",
+  "updatedAt": "2026-12-03T12:33:43.329Z",
   "app": "Portal público do Lions Clube de Cândido Mota",
   "version": "public-1.1.1",
   "data": {
@@ -297,17 +297,6 @@
         "onlineUrl": "https://meet.google.com/buv-cdin-bem"
       },
       {
-        "id": "e_msja259t_ohl7yt",
-        "name": "📊 Treinamento de Métricas e Portal Lions",
-        "date": "2026-08-11",
-        "time": "19:30",
-        "location": "",
-        "status": "Confirmado",
-        "description": "📅 No dia 11 de agosto (terça-feira), teremos o treinamento de Métricas e Portal Lions, que será conduzido pela PMJF Karina Casanova Lima.\n\n📊 Este treinamento é de extrema importância para os(as) Secretários(as) dos Clubes, mas é aberto e recomendado a TODOS os associados, independentemente de exercerem cargos. Conhecer as métricas e utilizar corretamente o Portal Lions fortalece a gestão do Clube e contribui para o sucesso de nossas ações! 🤝\n\n📌 Organizem-se em seus Clubes e incentivem a participação de todos!\n\n🏆 Lembramos que os treinamentos são critérios obrigatórios para a conquista do Prêmio Excelência de Clube de Lions Internacional.\n\n🎖️ E tem mais: o Distrito premiará os Clubes que participarem de todos os treinamentos do Ano Leonístico 2026/2027!\n\n💙 Contamos com a presença e o comprometimento de todos para realizarmos um excelente trabalho neste AL 2026/2027.\n\n🙌 Sua participação faz a diferença! Esperamos vocês! 🦁",
-        "locationType": "virtual",
-        "onlineUrl": "https://meet.google.com/wbj-munk-cmn"
-      },
-      {
         "id": "e_mtdrqddx_ftei99",
         "name": "🦁💙 Dia Nacional do LEOísmo 💙🦁",
         "date": "2026-08-28",
@@ -600,7 +589,6 @@
         "startsOn": "2026-07-01",
         "endsOn": "2027-06-30"
       }
-    ],
-    "trainings": []
+    ]
   }
 }
