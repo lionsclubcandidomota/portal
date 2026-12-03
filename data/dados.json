@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T14:33:19.726Z",
+  "updatedAt": "2026-12-03T14:33:41.832Z",
   "app": "Portal público do Lions Clube de Cândido Mota",
   "version": "public-1.1.1",
   "data": {
@@ -260,17 +260,6 @@
         "location": "Sede Lions Paraguaçu Paulista",
         "status": "Confirmado",
         "description": "",
-        "locationType": "physical",
-        "onlineUrl": ""
-      },
-      {
-        "id": "att_event_mx7nlr9b_19t1y",
-        "name": "🦁 Cerimônia de Posse da Nova Diretoria – AL 2026/2027",
-        "date": "2026-06-20",
-        "time": "08:00",
-        "location": "Sede Apae Cândido Mota",
-        "status": "Confirmado",
-        "description": "É com grande alegria que convidamos você para celebrar conosco a posse da nova diretoria do Lions Clube de Cândido Mota, para o Ano Leonístico 2026/2027.\n\nUm momento especial de renovação, compromisso e união, marcando o início de uma nova jornada de liderança e dedicação ao servir, fortalecendo nosso propósito de fazer a diferença na comunidade e transformar vidas.\n\n📅 20 de junho de 2026\n\nNovos desafios, novas conquistas e o mesmo ideal: Nós Servimos! 🦁",
         "locationType": "physical",
         "onlineUrl": ""
       },
