@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:00:25.322Z",
+  "updatedAt": "2026-12-14T19:01:25.820Z",
   "app": "Portal público do Lions Clube de Cândido Mota",
   "version": "public-1.1.1",
   "data": {
@@ -273,17 +273,6 @@
         "description": "",
         "locationType": "physical",
         "onlineUrl": ""
-      },
-      {
-        "id": "e_mxnn0y8n_fozwah",
-        "name": "🦁💙 REUNIÃO ORDINÁRIA – LIONS CLUBE DE CÂNDIDO MOTA",
-        "date": "2027-06-22",
-        "time": "20:00",
-        "location": "Sede Apae Cândido Mota",
-        "status": "Confirmado",
-        "description": "📅 Encontro dos associados para alinhamento de atividades, apresentação de assuntos importantes, planejamento de ações e fortalecimento do nosso companheirismo.\n\n🤝 Sua presença é muito importante! Juntos, seguimos trabalhando em prol da nossa comunidade e das causas do Lions.\n\n💛 Contamos com a participação de todos!\n\nNós Servimos! 🦁",
-        "locationType": "physical",
-        "onlineUrl": ""
       }
     ],
     "meetings": [
@@ -495,6 +484,17 @@
         "locationType": "physical",
         "onlineUrl": "",
         "status": "Pendente"
+      },
+      {
+        "id": "e_mxnn0y8n_fozwah",
+        "date": "2027-06-22",
+        "time": "20:00",
+        "location": "Sede Apae Cândido Mota",
+        "theme": "🦁💙 REUNIÃO ORDINÁRIA – LIONS CLUBE DE CÂNDIDO MOTA",
+        "notes": "📅 Encontro dos associados para alinhamento de atividades, apresentação de assuntos importantes, planejamento de ações e fortalecimento do nosso companheirismo.\n\n🤝 Sua presença é muito importante! Juntos, seguimos trabalhando em prol da nossa comunidade e das causas do Lions.\n\n💛 Contamos com a participação de todos!\n\nNós Servimos! 🦁",
+        "locationType": "physical",
+        "onlineUrl": "",
+        "status": "Confirmado"
       }
     ],
     "trainings": [
