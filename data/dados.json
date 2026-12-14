@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:05:18.402Z",
+  "updatedAt": "2026-12-14T19:05:37.920Z",
   "app": "Portal público do Lions Clube de Cândido Mota",
   "version": "public-1.1.1",
   "data": {
@@ -587,6 +587,17 @@
       {
         "id": "m_mxnn78dj_ssne8m",
         "date": "2027-11-09",
+        "time": "20:00",
+        "location": "Sede Apae Cândido Mota",
+        "theme": "🦁💙 REUNIÃO ORDINÁRIA – LIONS CLUBE DE CÂNDIDO MOTA",
+        "notes": "📅 Encontro dos associados para alinhamento de atividades, apresentação de assuntos importantes, planejamento de ações e fortalecimento do nosso companheirismo.\n\n🤝 Sua presença é muito importante! Juntos, seguimos trabalhando em prol da nossa comunidade e das causas do Lions.\n\n💛 Contamos com a participação de todos!\n\nNós Servimos! 🦁",
+        "locationType": "physical",
+        "onlineUrl": "",
+        "status": "Pendente"
+      },
+      {
+        "id": "m_mxnn7nf8_6k2jfk",
+        "date": "2027-11-23",
         "time": "20:00",
         "location": "Sede Apae Cândido Mota",
         "theme": "🦁💙 REUNIÃO ORDINÁRIA – LIONS CLUBE DE CÂNDIDO MOTA",
